@@ -86,7 +86,7 @@ Pages built from a single brief in earlier v2 runs:
   </tr>
 </table>
 
-The photographs are real, found in open archives and credited by the skill ([credits](examples/v2/CREDITS.md)). Watch the [launch film](https://github.com/nova-claud-support/NC-AGENT-SKILL-/releases/tag/v2.0.0).
+The photographs are real, found in open archives and credited by the skill ([credits](examples/v2/CREDITS.md)). Watch the [launch film](v2.0.0).
 
 ## Install
 
