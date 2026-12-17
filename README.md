@@ -16,3 +16,8 @@ Each imported project retains its own license and attribution files in its folde
 ## Repository
 
 Maintained in [NC AGENT SKILL](https://github.com/nova-claud-support/NC-AGENT-SKILL-).
+
+
+## GSAP Skills
+
+- **GSAP Skills** — official GreenSock AI skills for core tweens, timelines, ScrollTrigger, plugins, utilities, React, performance, and Vue/Svelte frameworks. Includes example projects and MIT license. [Open folder](https://github.com/nova-claud-support/NC-AGENT-SKILL-/tree/main/skills/gsap-skills)
