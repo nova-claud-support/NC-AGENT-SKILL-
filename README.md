@@ -21,3 +21,8 @@ Maintained in [NC AGENT SKILL](https://github.com/nova-claud-support/NC-AGENT-SK
 ## GSAP Skills
 
 - **GSAP Skills** — official GreenSock AI skills for core tweens, timelines, ScrollTrigger, plugins, utilities, React, performance, and Vue/Svelte frameworks. Includes example projects and MIT license. [Open folder](https://github.com/nova-claud-support/NC-AGENT-SKILL-/tree/main/skills/gsap-skills)
+
+
+## Playwright CLI
+
+- **Microsoft Playwright CLI** — browser automation for coding agents, with the CLI skill, reference guides, React-independent browser workflows, tests, and examples. Licensed under Apache-2.0. [Open folder](https://github.com/nova-claud-support/NC-AGENT-SKILL-/tree/main/skills/playwright-cli)
