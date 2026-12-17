@@ -258,3 +258,13 @@ If Taste Skill helps you, consider sponsoring:
 ## License
 
 [MIT License](LICENSE) · Copyright (c) 2026 Leonxlnx
+
+
+## Imported Agent Skills
+
+This repository currently contains independently organized skill collections:
+
+- **Taste Skill** — frontend design quality guidance, references, and helper scripts: [skills/taste-skill](skills/taste-skill/README.md)
+- **Impeccable** — design vocabulary and workflow skill for coding agents, with its reference library, agent definitions, and skill scripts: [skills/impeccable](skills/impeccable/README.md)
+
+Each imported project retains its original license and author attribution. This repository is a collection of third-party skills; it is not the original upstream project.
