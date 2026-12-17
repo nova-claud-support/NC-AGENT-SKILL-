@@ -7,6 +7,7 @@ A curated collection of agent skills and developer tools.
 - [Taste Skill](skills/taste-skill/SKILL.md) — visual design, UI/UX direction, layout and presentation guidance.
 - [Impeccable](skills/impeccable/SKILL.md) — design quality, critique, polish, accessibility and interface refinement.
 - [Design Extract](skills/design-extract/SKILL.md) — extract website design systems, tokens, typography, colors and implementation guidance.
+- [React Bits](skills/react-bits/SKILL.md) — animated React components, text effects, backgrounds and micro-interactions.
 
 ## License and attribution
 
