@@ -16,7 +16,6 @@ Works with Claude Code, Grok Build, Codex CLI, GitHub Copilot, Devin, Replit Age
 
 | Without Impeccable | With Impeccable |
 |---|---|
-| ![Villa Castagneto built without Impeccable: cream background, a thin serif headline with an italic accent, two pill buttons, and flat vector illustrations in rounded cards](https://github.com/nova-claud-support/NC-AGENT-SKILL-/raw/main/docs/images/readme-without.webp) | ![Villa Castagneto built with Impeccable: a full-bleed engraved night scene of the villa on its cliff above the sea, a condensed cream and vermilion headline, and a month strip along the bottom](https://github.com/nova-claud-support/NC-AGENT-SKILL-/raw/main/docs/images/readme-with.webp) |
 
 Same model (Fable 5.1), same brief: a fourteen-room family guesthouse on the Ligurian coast. Without Impeccable, it builds the tasteful default: cream page, thin serif, italic accent, pill buttons. With it, the page is built around one picture: the house at night, seen from the water.
 
@@ -140,7 +139,7 @@ Node is only needed for `npx`. The skill itself runs a self-contained engine bin
 <details>
 <summary><b>Claude Code and Copilot plugins</b></summary>
 
-**Claude Code:** `/plugin marketplace add pbakaus/impeccable`, then open `/plugin` and install Impeccable.
+**Claude Code:** run `npx impeccable install` from your project directory, then reload Claude Code.
 
 **GitHub Copilot in VS Code:** install [Impeccable from the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=renaissance-geek.impeccable) or run `code --install-extension renaissance-geek.impeccable`. Needs VS Code 1.109.3+, Copilot Chat, and a trusted workspace. It installs the skill without the hook. [Details](docs/VSCODE-EXTENSION.md).
 
@@ -247,7 +246,7 @@ The folders that hold decision-round state (`.impeccable/questions/`, `.impeccab
 
 ## Community
 
-- [Issues](https://github.com/nova-claud-support/NC-AGENT-SKILL-/issues) for bugs, questions, and ideas. Outside contributions start with an issue; see [DEVELOP.md](docs/DEVELOP.md).
+- See the project documentation and license included in this folder.
 - [Changelog](https://impeccable.style/changelog) for what shipped.
 - Follow [@pbakaus](https://x.com/pbakaus) for release notes and new rules.
 
