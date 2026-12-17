@@ -1,0 +1,21 @@
+{
+  "name": "taste-skill",
+  "interface": {
+    "displayName": "Taste Skill"
+  },
+  "plugins": [
+    {
+      "name": "taste-skill",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/nova-claud-support/NC-AGENT-SKILL-.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    }
+  ]
+}
